@@ -25,36 +25,6 @@
 💾 **Ваши данные в безопасности**  
 Все книги сохраняются на вашем устройстве и будут доступны даже без интернета
 
----
-
-## Как это выглядит?
-
-### Приветственные экраны
-![LaunchScreen](Screenshots/launchScreen1.png)
-![LaunchScreen](Screenshots/launchScreen2.png)
-![LaunchScreen](Screenshots/launchScreen3.png)
-
-### Поиск книг
-![Search](Screenshots/searchBook.png)
-
-### Результаты поиска
-![SearchResults](Screenshots/listOfMatchBooks.png)
-
-### Информация о книге
-![BookDetails](Screenshots/bookCard.png)
-
-### Добавление в список
-![AddToList](Screenshots/addBookToList.png)
-
-### Список книг, которые вы уже прочитали
-![MyBooks](Screenshots/resultOfFirstAction.png)
-
-### Список книг, которые вы хотите прочитать
-![MyBooks](Screenshots/resultOfFirstAction.png)
-
-
----
-
 ## Для кого это приложение?
 
 ✅ Для тех, кто постоянно забывает названия понравившихся книг  
